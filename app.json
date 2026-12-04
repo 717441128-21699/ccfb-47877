@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "水文测流",
+    "slug": "hydrology-discharge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "liuliang",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0b6e4f"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-status-bar"
+    ],
+    "android": {
+      "package": "com.qingshan.hydrology",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0b6e4f"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.qingshan.hydrology"
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
